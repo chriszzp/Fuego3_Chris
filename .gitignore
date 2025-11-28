@@ -1,0 +1,20 @@
+# Archivos compilados
+*.class
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Imágenes grandes (opcional - descomenta si no quieres subirlas al repo)
+# resources/images/*.png
+# resources/images/*.jpg
+
